@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@google/genai": "latest",
-    "next": "latest",
+    "next": "15.5.8",
     "react": "latest",
     "react-dom": "latest"
   }
